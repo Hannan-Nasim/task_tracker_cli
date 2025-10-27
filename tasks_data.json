@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "description": "Complete the project documentation",
+        "status": "todo",
+        "createdAt": "2025-10-27",
+        "updatedAt": "2025-10-27"
+    },
+    {
+        "id": 2,
+        "description": "do that thing",
+        "status": "todo",
+        "createdAt": "2025-10-27",
+        "updatedAt": "2025-10-27"
+    }
+]
